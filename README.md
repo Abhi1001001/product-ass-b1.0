@@ -1,7 +1,7 @@
-<h1 align="center">🚀 Auth Backend API</h1>
+<h1 align="center">🚀 Product Listing Backend API</h1>
 
 <p align="center">
-  A secure authentication backend built with Node.js, Express, and MongoDB.
+  A secure product listing backend built with Node.js, Express, and MongoDB.
 </p>
 
 <hr />
@@ -42,7 +42,7 @@ backend/
  │    └── authRoutes.js
  ├── middleware/
  │    └── authMiddleware.js
- ├── config/
+ ├── database/
  │    └── db.js
  ├── .env
  ├── server.js
@@ -70,8 +70,8 @@ npm install
 
 <pre>
 PORT=5000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
+MONGO_URI=mongodb+srv://pro123:pro123@cluster0.xgkmc0p.mongodb.net/?appName=Cluster0
+JWT_SECRET=jh4j56bj45b6hhb
 </pre>
 
 <h3>4. Run Server</h3>
@@ -88,7 +88,7 @@ npm run dev
 <h3>Auth Routes</h3>
 
 <ul>
-  <li><b>POST</b> /api/auth/signup → Register new user</li>
+  <li><b>POST</b> /api/auth/register → Register new user</li>
   <li><b>POST</b> /api/auth/login → Authenticate user</li>
 </ul>
 
@@ -99,7 +99,7 @@ npm run dev
 <h3>Signup</h3>
 
 <pre>
-POST /api/auth/signup
+POST /api/auth/register
 
 {
   "name": "Abhishek",
@@ -159,16 +159,6 @@ Authorization: Bearer &lt;token&gt;
   <li>📧 Email verification</li>
   <li>🔐 Password reset (OTP / Email)</li>
   <li>📊 Role-based authentication (Admin/User)</li>
-</ul>
-
-<hr />
-
-<h2>🐞 Common Issues</h2>
-
-<ul>
-  <li><b>MongoDB connection error</b> → Check MONGO_URI</li>
-  <li><b>JWT error</b> → Verify JWT_SECRET</li>
-  <li><b>req.body undefined</b> → Use express.json() middleware</li>
 </ul>
 
 <hr />
