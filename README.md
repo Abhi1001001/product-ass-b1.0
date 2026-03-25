@@ -55,8 +55,8 @@ backend/
 
 <h3>1. Clone Repository</h3>
 <pre>
-git clone https://github.com/your-username/your-backend-repo.git
-cd your-backend-repo
+git clone https://github.com/Abhi1001001/product-ass-b1.0.git
+cd product-ass-b1.0
 </pre>
 
 <h3>2. Install Dependencies</h3>
